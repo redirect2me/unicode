@@ -1,0 +1,6 @@
+#
+# robots.txt for VectorLogoZone
+#
+
+User-agent: *
+Disallow: /honeypot.txt

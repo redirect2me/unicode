@@ -1,0 +1,9 @@
+*~
+.cache
+crash.log
+*.env
+.idea/
+_site
+tmp/
+_tmp/
+*.tmp
